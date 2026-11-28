@@ -45,7 +45,7 @@ Before making changes, review the existing files in `backend/` and `frontend/` a
 
 ```bash
 cd backend
-npm install
+npm run install:all
 node server.js
 ```
 
@@ -158,7 +158,7 @@ The build command must complete without errors and generate the Vue production a
 Document the exact commands needed to install, build, and start your completed application. A typical production test workflow is:
 
 ```bash
-npm install
+npm run install:all
 npm run build
 npm start
 ```
@@ -322,4 +322,45 @@ Your work will be evaluated for:
 - code organization and maintainability;
 - required interface quality and accessibility; and
 - clear documentation and user experience.
+
+## Completed Application Setup
+
+### Required software
+
+- Node.js and npm
+- MongoDB Community Edition running locally
+- A modern web browser
+
+The submitted `.env` file uses this local database:
+
+```text
+MONGODB_URI=mongodb://127.0.0.1:27017/cis3339_homework1
+PORT=3000
+```
+
+Start MongoDB Community Edition before starting the application. The database and collections are created automatically.
+
+### Install dependencies
+
+From the project root:
+
+```powershell
+npm install
+```
+
+The install script installs both the Vue frontend and Express backend dependencies.
+
+### Create the production build
+
+```powershell
+npm run build
+```
+
+### Start the application
+
+```powershell
+npm start
+```
+
+Open **http://localhost:3000** in a browser.
 
